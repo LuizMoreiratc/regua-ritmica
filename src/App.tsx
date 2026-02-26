@@ -300,7 +300,7 @@ const App: React.FC = () => {
         </div>
 
         {/* ── LIÇÕES VIEW ── */}
-        {(appMode === 'game' || appMode === 'game-play') && appMode !== 'free' && renderLevelSelector()}
+        {(appMode === 'game' || appMode === 'game-play') && renderLevelSelector()}
 
         {/* ── SEQUENCER + MIXER (free or game-play) ── */}
         {(appMode === 'free' || appMode === 'game-play') && (
